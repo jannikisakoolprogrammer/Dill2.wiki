@@ -1,11 +1,11 @@
-- Home
-- Why the name?  What about the 2?
-- Features
-- Placeholders
-- Requirements
-- Bugs / Known issues
-- Change history
-- Problems
-- License
-- Author
-- Video tutorial
+- [Home](https://github.com/jannikisakoolprogrammer/Dill2/wiki)
+- [Why the name?  What about the 2?]()
+- [Features]()
+- [Placeholders]()
+- [Requirements]()
+- [Bugs / Known issues]()
+- [Change history]()
+- [Problems]()
+- [License]()
+- [Author]()
+- [Video tutorial]()

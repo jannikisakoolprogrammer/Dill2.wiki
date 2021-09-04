@@ -1,0 +1,1 @@
+Dill 2 is licensed under the GNU General Public License 3.0. A different license applies to phpseclib, which is used within Dill 2 and licensed under the X11 License, which in turn is fully compatible with the GNU GPL.

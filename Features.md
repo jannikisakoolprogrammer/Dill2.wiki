@@ -1,0 +1,8 @@
+- Automatic navigation generation for common navigations
+- Automatic page generation
+- Built-in test-server to review the website
+- Ability to upload the website to server using SSH, FTP or FTPS
+- Projects can be exported and imported
+- Clear and easy GUI
+- Use HTML and/or PHP
+- Use Markdown

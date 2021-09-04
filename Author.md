@@ -1,0 +1,1 @@
+Dill 2 was developed solely by me, Jannik.
